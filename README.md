@@ -29,6 +29,11 @@
 
 ## 專案列表
 
+### 2026 年 12 月 15 日新增
+
+#### Jeriel（台北） - [官網](https://www.tucope.com/zh)
+* :white_check_mark: [Tucope](https://www.tucope.com/zh)：和朋友家人一起管錢的記帳 App，打一句話就能記帳、分帳、記下誰欠誰，不用綁定銀行，也能在 Claude 與 ChatGPT 裡使用，iOS 與 Android 免費下載
+
 ### 2026 年 7 月 14 日新增
 
 #### 薛祖淵 Amos - [官網](https://moze.app)
