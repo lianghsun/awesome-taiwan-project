@@ -4,6 +4,13 @@
 
 這裡收錄的是給工程師用的作品——開源函式庫、命令列工具、編輯器外掛與可自架的服務，使用上通常需要寫程式或下指令。給一般人打開即用的網站與 App，請看主版面。
 
+### 2026 年 12 月 26 日新增
+
+#### HHHuang - [GitHub](https://github.com/thorughbred78ai-svg)
+* :white_check_mark: [taiwan-gis-ai](https://github.com/thorughbred78ai-svg/taiwan-gis-ai)：Rust GIS 圖層探索工具，整合台灣即時天氣、水情、警報圖層與本機 Ollama 問答、自動報告，資料不出本機、免雲端金鑰，雙語介面、MIT 授權
+* :white_check_mark: [taiwan-gov-data-mcp](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp)：台灣政府開放資料 MCP 伺服器（Rust stdio JSON-RPC，31 個工具），讓 AI 助理查詢水位、停水停電、公車、自行車與中央機關公開 API，唯讀優先、寫入需確認
+* :white_check_mark: [taiwan-water-open-series](https://github.com/thorughbred78ai-svg/taiwan-water-open-series)：台灣水資源開放系列入口，彙整 11 個 MIT 水資源工具（即時資料、水文、水理檢核、影響評估、統計），附分類搜尋與本機狀態偵測
+
 ### 2026 年 7 月 18 日新增
 
 #### AndyAWD 與 GDG Kaohsiung 社群團隊（高雄） - [GitHub](https://github.com/gdg-kh)
