@@ -29,6 +29,11 @@
 
 ## 專案列表
 
+### 2026 年 12 月 29 日新增
+
+#### chenmmh - [GitHub](https://github.com/chenmmh)
+* :white_check_mark: [Typin](https://typin-ime.github.io/)：介面現代的 Windows 11 注音輸入法，支援主題詞庫、表情符號、快速片語與中英混打，免費開源、離線運作
+
 ### 2026 年 7 月 14 日新增
 
 #### 薛祖淵 Amos - [官網](https://moze.app)
