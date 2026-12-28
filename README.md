@@ -29,6 +29,11 @@
 
 ## 專案列表
 
+### 2026 年 12 月 28 日新增
+
+#### 阿鴨筆記 (tinyducknotes)
+* :white_check_mark: [小鴨免費工具 Tiny Duck Tools](https://tinyducktools.com/zh-tw/)：免費線上計算與檔案工具網站，提供台灣特休、加班費、薪資、資遣費試算，以及 PDF 合併分割和圖片壓縮，計算和檔案都在瀏覽器處理
+
 ### 2026 年 7 月 14 日新增
 
 #### 薛祖淵 Amos - [官網](https://moze.app)
